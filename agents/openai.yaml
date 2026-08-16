@@ -1,0 +1,4 @@
+interface:
+  display_name: "Relay Context"
+  short_description: "Relay the latest relevant context as a prompt"
+  default_prompt: "Use $relay-context to turn the latest relevant topic into a self-contained prompt for another agent or conversation."
